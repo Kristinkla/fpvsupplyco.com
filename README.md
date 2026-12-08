@@ -1,7 +1,7 @@
 <meta name="google-site-verification" content="B979JKMXFQ5ZysuaLfW87ONwFxWBcaqqI0vXXP-gJtM" />
 <div align="center">
 
-# FPV Supply Co — FPV Parts, Wholesale & Custom Drone Solutions
+# FPVSupplyCo — FPV Parts, Wholesale & Custom Drone Solutions
 
 **Source FPV components, place bulk orders, and develop custom ready-to-fly drone platforms — with reliable factory supply support.**
 
@@ -13,7 +13,7 @@
 
 ## Who We Are
 
-[**FPV Supply Co**](https://fpvsupplyco.com) is a B2B supplier of FPV hardware — flight controllers, ESCs, motors, frames, cameras, VTX, receivers, and complete ready-to-fly platforms. We work with **FPV brands, distributors, drone startups, and project buyers** worldwide, supporting everything from a single component order to scalable OEM/ODM manufacturing.
+[**FPVSupplyCo**](https://fpvsupplyco.com) is a B2B supplier of FPV hardware — flight controllers, ESCs, motors, frames, cameras, VTX, receivers, and complete ready-to-fly platforms. We work with **FPV brands, distributors, drone startups, and project buyers** worldwide, supporting everything from a single component order to scalable OEM/ODM manufacturing.
 
 Whether you are launching your own FPV product line, expanding a retail catalog, prototyping a custom platform, or equipping an education program, we handle sourcing, quality control, and export logistics.
 
@@ -61,7 +61,7 @@ Global logistics support for business buyers, including consolidated shipments a
 
 ## Applications We Support
 
-| Application | How FPV Supply Co Helps | Learn More |
+| Application | How FPVSupplyCo Helps | Learn More |
 |---|---|---|
 | **Industrial Inspection** | Customized FPV platforms for capturing detailed aerial data in challenging environments | [Details →](https://fpvsupplyco.com/pages/about-us-manufacturing-capabilities) |
 | **Agriculture Technology** | Hardware supporting crop monitoring, field inspection, and precision farming | [Details →](https://fpvsupplyco.com/pages/about-us-manufacturing-capabilities) |
@@ -109,7 +109,7 @@ This repo doubles as a public reference for FPV builders and buyers. Everything 
 
 <div align="center">
 
-### FPV Supply Co
+### FPVSupplyCo
 
 [fpvsupplyco.com](https://fpvsupplyco.com) — FPV Parts, Wholesale & Custom Drones
 
